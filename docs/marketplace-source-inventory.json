@@ -1,0 +1,1630 @@
+{
+  "version": "0.1",
+  "status": "candidate_inventory_not_content_audit",
+  "source": "echoesofhumanity/Echoes-5",
+  "main": "7c086133690e9037e0b6e83e1cb845c19720836c",
+  "feature": "dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc",
+  "preview": "c4f1c02ce229f9cdf6f40f861286950347370ac9",
+  "branches": [
+    {
+      "name": "backup/admin-v3-stable-2026-09-19",
+      "sha": "f5f24bd11c6414c8b08ad3b2fb1923c803a7e118"
+    },
+    {
+      "name": "backup-admin-v3-2026-09-18",
+      "sha": "b428a78def1741dea51c386351e23dc846adbb11"
+    },
+    {
+      "name": "design/synthetic-gallery-mobile-cinematic-v1",
+      "sha": "9f39299466eedcb7d315cf02b8827a2ab37670d5"
+    },
+    {
+      "name": "design/synthetic-gallery-portrait-frame-badge-v1",
+      "sha": "d5f641951a4b806b1ff73dc7d87ebed0dcb3dbbb"
+    },
+    {
+      "name": "design/synthetic-image-controls-compact-v1",
+      "sha": "f7dd57cafe5fe2bbf14f746f5bb11329eebfce7e"
+    },
+    {
+      "name": "feat/unified-flow-customer-gallery-preview-v1",
+      "sha": "a0dfc10fdf240c338e650e6fdc1278a5aa2a8397"
+    },
+    {
+      "name": "feat/unified-flow-image-order-cover-v1",
+      "sha": "c7e7d6cbaf74f67a7f61a53a4f159bf580e7b232"
+    },
+    {
+      "name": "feature/image-policy-nine-language-v1",
+      "sha": "aa050a232684da7c168a6ecd1a36dd184d78ee13"
+    },
+    {
+      "name": "feature/marketplace-v2-ec-experience",
+      "sha": "dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc"
+    },
+    {
+      "name": "feature/producer-image-policy-integration-v1",
+      "sha": "e65fb901902d88a0f09ddca019e05c9ce3d56533"
+    },
+    {
+      "name": "feature/producer-product-portal-v1-isolated",
+      "sha": "46ee3d862a3d060ffc354e5a0fc2440a0e7e5e9d"
+    },
+    {
+      "name": "feature/producer-unified-flow-label-fix-v1",
+      "sha": "9f5de10640c03c6ca18336941f6ef38a4b2e129d"
+    },
+    {
+      "name": "feature/producer-unified-flow-v1",
+      "sha": "5813b1c34765c7eff79e0bff500501ada9592cf6"
+    },
+    {
+      "name": "feature/product-image-i18n-nine-v1",
+      "sha": "2f18c24ffa962aebe842664dc018a91ddbb35622"
+    },
+    {
+      "name": "fix/merchandise-synthetic-cart-dialog-transition",
+      "sha": "4d67ff91c1dcdb061d287df74753c0b8087a3264"
+    },
+    {
+      "name": "fix/synthetic-cover-gallery-sync-v1",
+      "sha": "c394dcc4c5d0fc093a8bbb49f58282478ee8487b"
+    },
+    {
+      "name": "fix/synthetic-gallery-localized-destination-v1",
+      "sha": "b78d57dc68c7b012d62995aa3beb29d78b92020d"
+    },
+    {
+      "name": "fix/synthetic-image-controls-layout-root-cause-v1",
+      "sha": "c81c69df3199bd5272c9ffdb929e0cc4634581eb"
+    },
+    {
+      "name": "fix/synthetic-mobile-gallery-grid-enforce-v3",
+      "sha": "3c8117965c007a922b533ea0496357bd1538bc08"
+    },
+    {
+      "name": "fix/synthetic-mobile-two-column-cover-sync-v2",
+      "sha": "8433cc53c87ecaea026813d3187446ced7d3589d"
+    },
+    {
+      "name": "fix/synthetic-target-selector-i18n-v1",
+      "sha": "43e584a5564e7c5cac2628c1807a570c0a3c20c8"
+    },
+    {
+      "name": "fix/unified-flow-default-text-v1",
+      "sha": "db8bc595de0664419bba5e0bcaa70c1ea442913a"
+    },
+    {
+      "name": "fix/unified-flow-dictionary-offset-v1",
+      "sha": "73c4b94f596f4e8dcc05447bffa0395b876d1732"
+    },
+    {
+      "name": "fix/unified-flow-file-picker-v1",
+      "sha": "16ed0f10969b4e409c49765b84f35b0083457a91"
+    },
+    {
+      "name": "fix/unified-flow-image-append-v1",
+      "sha": "bba8f1375f1f4d9503e4edd8703771102b02a489"
+    },
+    {
+      "name": "fix/unified-flow-localization-v1",
+      "sha": "be0845475f570551e11c4bc8146369d7ddbb2626"
+    },
+    {
+      "name": "fix/unified-flow-single-image-remove-v1",
+      "sha": "c80876c07ff75d848f2efca7648e15d412daa43d"
+    },
+    {
+      "name": "fix/unified-flow-single-image-replace-v1",
+      "sha": "72bc9ca32a497677622a40d1d8b12e1031ca0e0f"
+    },
+    {
+      "name": "main",
+      "sha": "7c086133690e9037e0b6e83e1cb845c19720836c"
+    },
+    {
+      "name": "public-portal-core-v01",
+      "sha": "2d19f8d42e818e28cd48ccfa38335a94cea98709"
+    },
+    {
+      "name": "test/marketplace-v2-isolated-acceptance",
+      "sha": "0a0ca37fa7f44c859df027ce98f632d255d0d230"
+    }
+  ],
+  "main_candidates": [
+    {
+      "path": ".github/workflows/marketplace-synthetic-tests.yml",
+      "sha": "4699c5766c153897551978bfd3ea05384738a6b6"
+    },
+    {
+      "path": ".github/workflows/marketplace-v2-postgres-smoke.yml",
+      "sha": "02d3863f05de45f44508909ac6865b245e575ad3"
+    },
+    {
+      "path": ".github/workflows/marketplace-v2-staging-http-gate.yml",
+      "sha": "71312ceaa0627fbfa7b598daf8ca8c282bdaf980"
+    },
+    {
+      "path": ".github/workflows/marketplace-v2-staging-positive-identity.yml",
+      "sha": "01433b2a53f6bc219c2e88be901c4809abae1b06"
+    },
+    {
+      "path": ".github/workflows/marketplace-v2-unsplit-reference.yml",
+      "sha": "f626304daa97612448e19919facac1ab131222ec"
+    },
+    {
+      "path": ".github/workflows/merchandise-synthetic-cart-browser.yml",
+      "sha": "4165803aedb5a84d1bc2764300126864da1a6a00"
+    },
+    {
+      "path": "admin-v3/core/navigation.js",
+      "sha": "14a1caa1777e1af2ffb404724e74d434c095c25e"
+    },
+    {
+      "path": "assets/data/marketplace-catalog.json",
+      "sha": "8a3084ed652acbd00f3716b7a855a3a4ffd89094"
+    },
+    {
+      "path": "assets/data/merchandise-catalog.json",
+      "sha": "7539ff3ba4a40a736f90a00bc5567ef24024b6af"
+    },
+    {
+      "path": "assets/js/governance-i18n.js",
+      "sha": "722481e33bd23ab8e124d6b12042d3bfa97c8dcf"
+    },
+    {
+      "path": "assets/js/i18n.js",
+      "sha": "abe9bbbaed66a8ec418c412547401e948fca86aa"
+    },
+    {
+      "path": "assets/js/layout.js",
+      "sha": "de4de350686aa36c019626b8116917ce26781d6b"
+    },
+    {
+      "path": "assets/js/marketplace-cart.js",
+      "sha": "507fb986433da7204d0e036136f83c676736c57b"
+    },
+    {
+      "path": "assets/js/marketplace-catalog.js",
+      "sha": "f120ca0c0488179c9b64eea2b74821e70f61479f"
+    },
+    {
+      "path": "assets/js/marketplace-selection.js",
+      "sha": "6c7ac0dc61f112e1bf108ef6e223646dc9ca39a3"
+    },
+    {
+      "path": "assets/js/marketplace-synthetic-order.js",
+      "sha": "1f150220eb7e226c670134396681d5b638d011ee"
+    },
+    {
+      "path": "assets/js/marketplace-v2-bridge.js",
+      "sha": "08c9d5bbcc5a7f96ec57b31b7f7ef498a6a732a8"
+    },
+    {
+      "path": "assets/js/merchandise-catalog.js",
+      "sha": "957863fbea231ce968604087c90c59574f407036"
+    },
+    {
+      "path": "assets/js/navigation.js",
+      "sha": "f5f3bd5145ce39c5a6cdda9fb28d868227f9a8bf"
+    },
+    {
+      "path": "assets/js/producer-publication-policy-v1-synthetic.js",
+      "sha": "46a830603403c2eef060bd3f10a9684ea7dfd56e"
+    },
+    {
+      "path": "docs/ec-marketplace-staged-integration-contract.md",
+      "sha": "3775f2139f3c25d6020e5ab74431e4c6149fce3c"
+    },
+    {
+      "path": "docs/ec-marketplace-synthetic-mvp-closeout.md",
+      "sha": "9af638495894fead1630d5469e7a8900348bed2f"
+    },
+    {
+      "path": "docs/ec-marketplace-transparent-cost-policy-draft.md",
+      "sha": "f0d6ff1af4cab7a2407d473efecd0458ca2e4c17"
+    },
+    {
+      "path": "docs/ec-wallet-72-hour-launch-gates.md",
+      "sha": "2e9eec295c240a313eef7a41c364be651eaf6e2e"
+    },
+    {
+      "path": "docs/ec-wallet-ledger-contract.md",
+      "sha": "22b2bd432b1e5f95b2045c2a8be0c5faa221bab0"
+    },
+    {
+      "path": "docs/governance-v11a-council-role-allocation.md",
+      "sha": "a9ab01f044494b95f4df285362d1eba0b6260251"
+    },
+    {
+      "path": "docs/marketplace-merchandise-ec-consolidated-audit-2026-10-17.md",
+      "sha": "4b4898d7acaac702a2760701f21f2e57b7a7e420"
+    },
+    {
+      "path": "docs/marketplace-merchandise-production-readiness-gates.md",
+      "sha": "698a44108d71e90e7fbd4d805262d477674f05bd"
+    },
+    {
+      "path": "docs/marketplace-multi-item-staging-schema-design.md",
+      "sha": "3884b6f3750a8a887b842d609a3ba422d230660c"
+    },
+    {
+      "path": "docs/marketplace-multi-store-architecture.md",
+      "sha": "0f88d540d3dbe60180714b06985138ea0f7de3df"
+    },
+    {
+      "path": "docs/marketplace-staging-existing-schema-audit.md",
+      "sha": "3e26f2d74f1a114d454d31fe9e78bc57ae88f85e"
+    },
+    {
+      "path": "docs/marketplace-staging-security-audit.md",
+      "sha": "b12ad2a85868243a6077d686c6c999130dd159ae"
+    },
+    {
+      "path": "docs/marketplace-storefront-read-model.md",
+      "sha": "3b5088ee3f0daa97482644f501dbc62fdfd1be80"
+    },
+    {
+      "path": "docs/marketplace-v2-acceptance-test-matrix.md",
+      "sha": "615de0bf7630d17b26ffc1609fade58ef9d9619a"
+    },
+    {
+      "path": "docs/marketplace-v2-allocation-rounding-test-vectors.md",
+      "sha": "ff4b1d891f0bea54d5978e53a60bb259f2597b61"
+    },
+    {
+      "path": "docs/marketplace-v2-atomic-checkout-contract.md",
+      "sha": "ba537667c7c9ca7ddb235b170518ac4151c913b9"
+    },
+    {
+      "path": "docs/marketplace-v2-consolidated-closure-audit-2026-10-18.md",
+      "sha": "f053a900462794905efb60893fb034beef9dd4c9"
+    },
+    {
+      "path": "docs/marketplace-v2-demo-cart-storage-eligibility-audit.md",
+      "sha": "a4294676861959982a6a318c2699661a29756eb8"
+    },
+    {
+      "path": "docs/marketplace-v2-ec-ledger-debit-reversal-contract.md",
+      "sha": "887092e76015b53424ae576092379f45ecb6fa0b"
+    },
+    {
+      "path": "docs/marketplace-v2-final-test-gate-2026-10-19.md",
+      "sha": "0a93c82c3adc931ea404402be75e6b7923e10245"
+    },
+    {
+      "path": "docs/marketplace-v2-frontend-integration-boundary-audit.md",
+      "sha": "e98f8c0219ccbdbac9b9a7a663634f3ca42078bb"
+    },
+    {
+      "path": "docs/marketplace-v2-github-ec-integration-audit.md",
+      "sha": "2941509ae60a3287a391af8e1ff61e9ac1828a55"
+    },
+    {
+      "path": "docs/marketplace-v2-global-lock-order-and-seller-concurrency.md",
+      "sha": "56968caad76b2c7b361ec0b8b7da96169583bbe6"
+    },
+    {
+      "path": "docs/marketplace-v2-independent-staging-catalog-contract.md",
+      "sha": "60f7f2c836c1db1575291775416b783b25bb877a"
+    },
+    {
+      "path": "docs/marketplace-v2-integration-blockers-and-activation-gates.md",
+      "sha": "fb9b9e780ede2e1bb16d5cfb71c3af677b8ccbb9"
+    },
+    {
+      "path": "docs/marketplace-v2-isolated-journal-review-gates-2026-10-19.md",
+      "sha": "b935b866a6000ef1cf5ff175bf758bbde12ba532"
+    },
+    {
+      "path": "docs/marketplace-v2-isolated-order-inventory-schema-contract-2026-10-19.md",
+      "sha": "f77f6cc14916a9e7b6ce1b11c8ca6b74c9ab282d"
+    },
+    {
+      "path": "docs/marketplace-v2-isolated-synthetic-journal-architecture-2026-10-19.md",
+      "sha": "2112ad3f82f2b03accbb4aa60088c983b649770f"
+    },
+    {
+      "path": "docs/marketplace-v2-ledger-constraints-readonly-2026-10-19.md",
+      "sha": "5695e4409bb31b8e7124f1bcbf3c87f73ce700da"
+    },
+    {
+      "path": "docs/marketplace-v2-ledger-integrity-verification-plan.md",
+      "sha": "c424d4430441863a2d41b0628141b6fef2e85616"
+    },
+    {
+      "path": "docs/marketplace-v2-ledger-namespace-review.md",
+      "sha": "ab6242264066b224f260cee84df69a11cb550fa5"
+    },
+    {
+      "path": "docs/marketplace-v2-ledger-write-isolation-architecture.md",
+      "sha": "caa750faede4558dac971ae378ff488b23210c1e"
+    },
+    {
+      "path": "docs/marketplace-v2-limited-privilege-rpc-contract.md",
+      "sha": "1226bef476eb90807a67379d97137afa9711f833"
+    },
+    {
+      "path": "docs/marketplace-v2-preinstall-verification-package.md",
+      "sha": "f2543f6724ad20152b87a6152c294078fed937ec"
+    },
+    {
+      "path": "docs/marketplace-v2-reporting-compatibility-audit.md",
+      "sha": "d4f9c10ebc361b14c31a52839199a3e868bcc2e0"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-catalog-schema-gap-review.md",
+      "sha": "51d492c6b05f98562740c45e38ed0b396dc44b33"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-checkout-cancellation-source-audit.md",
+      "sha": "18bf760e361e7231cbbd107028cd6c26ad4d65dc"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-migration-assembly-and-test-plan.md",
+      "sha": "b0cffc059d8c3d2a2ed3253d3dc4eda8f75f8f43"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-positive-auth-test.md",
+      "sha": "9df6aa5f1f671bd5c1ed585997db0a93e8a83f46"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-readonly-schema-reality-2026-10-19.md",
+      "sha": "5a068102571e81556a66ff9fd56ca173cade3fef"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-rls-rpc-boundary-audit.md",
+      "sha": "21099443a4ebf3c8f4f917bc1dbbe028339fbde2"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-rollback-and-test-runbook.md",
+      "sha": "6532f1b6b81d7d0a94a83143ff33bf7589c035b8"
+    },
+    {
+      "path": "docs/marketplace-v2-stock-reservation-concurrency-contract.md",
+      "sha": "353d888974b492fd0af6d57de1b51a71d18e1729"
+    },
+    {
+      "path": "docs/marketplace-v2-synthetic-ledger-reconciliation-contract-2026-10-19.md",
+      "sha": "28de1a7f01f872a3214644610a952d1de23ae52c"
+    },
+    {
+      "path": "docs/marketplace-v2-unsplit-postgresql-rpc-acceptance-contract-2026-10-19.md",
+      "sha": "4fba4fc000e1fc9e7095891e2496ea043a7ca6f9"
+    },
+    {
+      "path": "docs/marketplace-v2-unsplit-rpc-isolated-postgres-test-plan-2026-10-19.md",
+      "sha": "09755fb124bde061bb27125dd06868baec3f301a"
+    },
+    {
+      "path": "docs/marketplace-v2-unsplit-test-only-policy-2026-10-18.md",
+      "sha": "78cf10f956325458667542f3ac3798c49ee868af"
+    },
+    {
+      "path": "docs/marketplace-v2-wallet-locking-audit.md",
+      "sha": "2ac04de642ff1c5f638a970c6db19d06b4dd2731"
+    },
+    {
+      "path": "docs/merchandise-public-catalog-access.md",
+      "sha": "8815dd0b4681b5ae831d9a9bd67058fa6f747110"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-multi-item-v2.DRAFT.sql",
+      "sha": "575d68e2a235979a99f26082aaa9de2cf4c9215b"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-allocation-reconciliation.DRAFT.sql",
+      "sha": "4fb3536e90e0504e1f7dbb48da52b2fec70c29e2"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-allocation-transition-guards.DRAFT.sql",
+      "sha": "4ef1e39d51ae310370c3414bcc478bd96ed2fa11"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-atomic-cancel.DRAFT.sql",
+      "sha": "2367030ce84d688b2209eac9901e5db00d5c4448"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-atomic-checkout.DRAFT.sql",
+      "sha": "64ac36ae65982d4d7138c9edab6ca6811f1efba8"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-cart-normalization.DRAFT.sql",
+      "sha": "66d9ce501ce35462ebd6148fed59ddefa79dadd5"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-consolidated-integrity-guards.DRAFT.sql",
+      "sha": "32c76834ecc6bd41ef3826a053a50007d77f0da7"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-independent-catalog.DRAFT.sql",
+      "sha": "0ea3cd571887eb16c99f1d32355074cabc72ea29"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-integrity-guards.DRAFT.sql",
+      "sha": "69ce76607c109d8753cd30ffa702e53784bce91d"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-ledger-event-reconciliation.DRAFT.sql",
+      "sha": "2170eb40762df12a143db7a436711e67aa4ba3e9"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-order-lifecycle-guards.DRAFT.sql",
+      "sha": "491d77f2405e45d8090a31e6bf18fd502d8d08f8"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-reservation-transition-guards.DRAFT.sql",
+      "sha": "946cffe0c43e8e186e2a44e343596eaf62f2c0d0"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-rpc-access-guards.DRAFT.sql",
+      "sha": "fcff7ccc9dde4bdb717d698452c6194e4d7de484"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-seller-allocations.DRAFT.sql",
+      "sha": "5d70091de134e0b93b529267732152395c16fa9e"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-unsplit-clearing.DRAFT.sql",
+      "sha": "c75e5e66debbc3b8da31ada9813e2f6bcc9816d5"
+    },
+    {
+      "path": "docs/sql/marketplace-v2-isolated-synthetic-wallet-journal.REVIEW.sql",
+      "sha": "2c666d152bb8605f60d26c5dd2540a82048e21d6"
+    },
+    {
+      "path": "ec-checkout-test.html",
+      "sha": "f172a8a91e2c59d6a68eac86c712839e5ce2c99b"
+    },
+    {
+      "path": "ec-wallet-preview.html",
+      "sha": "34ec9b76d891ca701daffff8038116bbb0bbe47d"
+    },
+    {
+      "path": "locales/ar/pages/marketplace-demo.json",
+      "sha": "76416fbe4ec095976448e41275774cfd9f1ede84"
+    },
+    {
+      "path": "locales/ar/pages/marketplace.json",
+      "sha": "0618213ea5bc21f4a0a6cb12628cc9e2bfb68a70"
+    },
+    {
+      "path": "locales/ar/pages/merchandise.json",
+      "sha": "4404408061d196f6b7a97e9e7db4e5bff9fed1e1"
+    },
+    {
+      "path": "locales/de/pages/marketplace-demo.json",
+      "sha": "2566acdc2888e6cf513953086adfe1c560661fdc"
+    },
+    {
+      "path": "locales/de/pages/marketplace.json",
+      "sha": "00165a2730b8a9990313b5f9343a9b2ba5220a28"
+    },
+    {
+      "path": "locales/de/pages/merchandise.json",
+      "sha": "0cb66bade66b549f1902a3fa026c275cd65dcbb3"
+    },
+    {
+      "path": "locales/en/pages/marketplace.json",
+      "sha": "4c42a440e3898ea38500bcd942280b17796b280c"
+    },
+    {
+      "path": "locales/en/pages/merchandise.json",
+      "sha": "5da07bc0dd9fb90cb24d0b0c99de15a54a9ae30c"
+    },
+    {
+      "path": "locales/es/pages/marketplace-demo.json",
+      "sha": "e5eac37b801a4beadd7b6ad8933b36a7f9571e7c"
+    },
+    {
+      "path": "locales/es/pages/marketplace.json",
+      "sha": "7df9b92afa91d7772b7250892ac0f5a41262b332"
+    },
+    {
+      "path": "locales/es/pages/merchandise.json",
+      "sha": "3b1ce3262e28c963b4c43cbd39986ca15d577940"
+    },
+    {
+      "path": "locales/fr/pages/marketplace-demo.json",
+      "sha": "55186b3536ab864e00de6e0495c4ded3d92a7eb0"
+    },
+    {
+      "path": "locales/fr/pages/marketplace.json",
+      "sha": "a3e55fc51305685f97bdb5f03538adcb62894fef"
+    },
+    {
+      "path": "locales/fr/pages/merchandise.json",
+      "sha": "f250bf6f3abb2f6daaa0b796e631c8bb80b55518"
+    },
+    {
+      "path": "locales/pt/pages/marketplace-demo.json",
+      "sha": "cb41438b0215ab3342b2616635c37222ddf68b25"
+    },
+    {
+      "path": "locales/pt/pages/marketplace.json",
+      "sha": "db1634a062f9297ffd74f9ced555d139ab99a910"
+    },
+    {
+      "path": "locales/pt/pages/merchandise.json",
+      "sha": "410872a16e1f01a05a7434148678baa2e9fcbc3a"
+    },
+    {
+      "path": "locales/ru/pages/marketplace-demo.json",
+      "sha": "4aea18e003b8af054d950cd4f8e6c1a3ee0fac83"
+    },
+    {
+      "path": "locales/ru/pages/marketplace.json",
+      "sha": "25262c3232919ea027d5ab2fed901d9fecee61fd"
+    },
+    {
+      "path": "locales/ru/pages/merchandise.json",
+      "sha": "cd71b201fc374a971df1bce2bcb45960fe689705"
+    },
+    {
+      "path": "locales/tr/pages/marketplace-demo.json",
+      "sha": "c23f1e89a39422f9822e111c2146b832d06da7bf"
+    },
+    {
+      "path": "locales/tr/pages/marketplace.json",
+      "sha": "ea58bddd01ab0a7cffe5e7f186f47423faa2c43f"
+    },
+    {
+      "path": "locales/tr/pages/merchandise.json",
+      "sha": "16d41147c6d9f69c1275d0acc1240b8458525b2d"
+    },
+    {
+      "path": "locales/zh/pages/marketplace-demo.json",
+      "sha": "2aaf5ffa687ddf4d3fbcf8310a458f3a2c7fa893"
+    },
+    {
+      "path": "locales/zh/pages/marketplace.json",
+      "sha": "36e355856339a49b6faea73ff0bd3a634749e725"
+    },
+    {
+      "path": "locales/zh/pages/merchandise.json",
+      "sha": "9e62a5ab37ab04a89d4b5c4a3b92192bb0404c7e"
+    },
+    {
+      "path": "marketplace-v2-standalone-preview.html",
+      "sha": "ac4e59a4117fdcd340306cd53820ba30fed99827"
+    },
+    {
+      "path": "marketplace.html",
+      "sha": "49a46be3b388503d0c8177e6629dce251c1ac39e"
+    },
+    {
+      "path": "merchandise.html",
+      "sha": "90707a178c307937df6e8cc5aa884f32f5929a3b"
+    },
+    {
+      "path": "producer-end-to-end-v1-synthetic.html",
+      "sha": "7e4e62cd2a5a9014a295d06a36a322d79cb4f929"
+    },
+    {
+      "path": "producer-image-policy-integration-v1-synthetic-test.html",
+      "sha": "85e2f5aa8241b4b32957c70ca6a46866bd3e0d08"
+    },
+    {
+      "path": "producer-image-upload-v1-isolated-preview.html",
+      "sha": "36ee764ccb1f9ad62c616d946da4b83125ae9488"
+    },
+    {
+      "path": "producer-product-image-link-v1-synthetic-test.html",
+      "sha": "64f4e02ad1da5dfd8ab58ca5651bba1f821490ae"
+    },
+    {
+      "path": "producer-product-portal-v1.html",
+      "sha": "1551957e732661d893bdaebfd80d53a18eea95df"
+    },
+    {
+      "path": "producer-role-policy-v1-synthetic-test.html",
+      "sha": "0a1ce2a15139df825663836da56de7c055d2c4d5"
+    },
+    {
+      "path": "producer-storefront-handoff-v1-synthetic.html",
+      "sha": "b9e5ead4a5f3b09f80bbcbe2138e434d0d1a1423"
+    },
+    {
+      "path": "producer-storefront-v1-synthetic-preview.html",
+      "sha": "3ade0664ee8c13326712f0e23163fc23939db411"
+    },
+    {
+      "path": "producer-unified-flow-v1-synthetic-test.html",
+      "sha": "5fc5cf8dd88ff307ccb7909f3c5c0fbca346f33e"
+    },
+    {
+      "path": "scripts/check-marketplace-v2-draft-safety.mjs",
+      "sha": "5efe98251b590081e89f86de64ca7a2d9d912778"
+    },
+    {
+      "path": "scripts/check-marketplace-v2-unsplit-integration.mjs",
+      "sha": "681511ebbe0be4d00e1ac33902aec0beb7ed7dbe"
+    },
+    {
+      "path": "sections/marketplace/collections.html",
+      "sha": "d6309b3fd23a973a9da281ab1e5c999dad22bebb"
+    },
+    {
+      "path": "sections/marketplace/cta.html",
+      "sha": "2e3ca238a9c30beb0bb43ec0ea6dc968b6aa2bdf"
+    },
+    {
+      "path": "sections/marketplace/economy.html",
+      "sha": "61c0571a1a30aaeb7d1ba6f75d246a3a2d1b3a10"
+    },
+    {
+      "path": "sections/marketplace/featured.html",
+      "sha": "d326f227a0ce4db60e1a5ed5f01787dedbc7bb60"
+    },
+    {
+      "path": "sections/marketplace/hero.html",
+      "sha": "f49bbfca583a4038abb370d77259287510722e5c"
+    },
+    {
+      "path": "sections/marketplace/library.html",
+      "sha": "825959ce7eba7c518af633ab7f62d5ce6066a3d9"
+    },
+    {
+      "path": "sections/marketplace/products.html",
+      "sha": "8c32b07421e72e8e45f23b135d78ec8d88c64f4e"
+    },
+    {
+      "path": "sections/marketplace/search.html",
+      "sha": "bf55487e3a0c2a63d84c19341c2577bd790dfdc5"
+    },
+    {
+      "path": "sections/marketplace/section-01.html",
+      "sha": "87021881c92544b0023a59db3f65f0694befba2c"
+    },
+    {
+      "path": "sections/marketplace/section-02.html",
+      "sha": "4a8098d20bc3a2f0b0a36178d6c63bedf291851d"
+    },
+    {
+      "path": "sections/marketplace/section-03.html",
+      "sha": "f5bd13b996e470f0ed3300269d5d44ff06223300"
+    },
+    {
+      "path": "sections/marketplace/storefronts.html",
+      "sha": "edb5ce26f9a674c00ecc41ee04e8471b094d26a6"
+    },
+    {
+      "path": "sections/marketplace/stores.html",
+      "sha": "83139e986d6ad6918a7d4ae5c1fb6c7bd11d8c4d"
+    },
+    {
+      "path": "sections/merchandise/cta.html",
+      "sha": "05b91f30b033067461d4607f1737f598b68b4aac"
+    },
+    {
+      "path": "sections/merchandise/hero.html",
+      "sha": "28d8a928f12ea522bcf2ebf73b5544e00174edfc"
+    },
+    {
+      "path": "sections/merchandise/products.html",
+      "sha": "e6afa095c65b4add6028ba8eb1a8efc0c4a35207"
+    },
+    {
+      "path": "sections/merchandise/section-01.html",
+      "sha": "1bdfea2a343c3ef0e4aed73b217c568ab346f85f"
+    },
+    {
+      "path": "sections/merchandise/section-02.html",
+      "sha": "23a44f8031fecaf55a0f8d14bf4aa768c2121183"
+    },
+    {
+      "path": "sections/merchandise/section-03.html",
+      "sha": "a8235c922e56d96d12ce42bc0bab0571e3639bde"
+    },
+    {
+      "path": "storefront.html",
+      "sha": "c4f221fc7d0edd42129fe2b530467cdb4f9f514b"
+    },
+    {
+      "path": "supabase/migrations/20261013000400_public_merchandise_catalog_projection.sql",
+      "sha": "ee3dfe07fa59d1b318dc5b94ea32702535bcedde"
+    },
+    {
+      "path": "supabase/migrations/20261013000500_create_marketplace_storefront_foundation.sql",
+      "sha": "f15c69385ccb709e31b8f8878dd3dbeb5168c901"
+    },
+    {
+      "path": "supabase/migrations/20261013000600_enforce_marketplace_store_product_ownership.sql",
+      "sha": "ace5ddcf27429ac8a5e69c5a9f500ce1a5606e14"
+    },
+    {
+      "path": "supabase/migrations/20261013000700_public_marketplace_storefront_projection.sql",
+      "sha": "06fbf45e490eed0e1f166ca3155629fecbe9edba"
+    },
+    {
+      "path": "tests/marketplace-cart.test.js",
+      "sha": "f45a5ce75ba7c3d5ef8594204843cdcf4a0d7db8"
+    },
+    {
+      "path": "tests/marketplace-catalog-cart-integration.test.js",
+      "sha": "9805642a8b93e60dbec6bdd20b31f78883707633"
+    },
+    {
+      "path": "tests/marketplace-language-switch-contract.test.js",
+      "sha": "e3bc23d1cf73952882af164e6ce73567dda4105e"
+    },
+    {
+      "path": "tests/marketplace-merchandise-consistency.test.js",
+      "sha": "4a243cfc5f1f26625e5cf6964f069247e87f86e0"
+    },
+    {
+      "path": "tests/marketplace-selection.test.js",
+      "sha": "0f916957482ec99f1f53ce7e0bcb981d1460b339"
+    },
+    {
+      "path": "tests/marketplace-single-demo-boundary.test.js",
+      "sha": "6dfd95014914bf64897bdd647f35dde26b63cc7d"
+    },
+    {
+      "path": "tests/marketplace-synthetic-order.test.js",
+      "sha": "8558c10164acda0cb669423fabb03cb7a432c624"
+    },
+    {
+      "path": "tests/marketplace-v2-bridge.test.mjs",
+      "sha": "e7159de3033ea734389242864c7c20962af2ff8a"
+    },
+    {
+      "path": "tests/marketplace-v2-draft-isolation.test.js",
+      "sha": "8f6e2b308366e35a6adee0655a87ebd27f3244b0"
+    },
+    {
+      "path": "tests/marketplace-v2-foreign-cancel.sql",
+      "sha": "c8ff15333d2e8cc5f33030af485ca2b6f274f28d"
+    },
+    {
+      "path": "tests/marketplace-v2-least-privilege.sql",
+      "sha": "127f0a881bdc21bc887845ea5c0e1041a670fcbe"
+    },
+    {
+      "path": "tests/marketplace-v2-order-ownership-rls.sql",
+      "sha": "a2209ef0c6ee9ab684b5285c25ddd07b6cc8c84c"
+    },
+    {
+      "path": "tests/marketplace-v2-postgres-cancel-race.sh",
+      "sha": "7cd06f685b8e94e330538d16aab9bc13fe8450d2"
+    },
+    {
+      "path": "tests/marketplace-v2-postgres-concurrency.sh",
+      "sha": "e0f6cb454e0ae115cb472796d84c184042ab7789"
+    },
+    {
+      "path": "tests/marketplace-v2-postgres-multicart.sql",
+      "sha": "b242b544411de0a3639cb4d5844289d7b76172ba"
+    },
+    {
+      "path": "tests/marketplace-v2-postgres-smoke.sql",
+      "sha": "ad2088fd20c19b952d45d0bea368e7cc41e70bad"
+    },
+    {
+      "path": "tests/marketplace-v2-real-auth-boundary.sql",
+      "sha": "e1424c83fcf9f5e4976005b5b2c0f6d5e00f0f6a"
+    },
+    {
+      "path": "tests/marketplace-v2-real-jwt-boundary.sql",
+      "sha": "6a786a45355f26cd5321fe0bf8f52f85edfe4d3a"
+    },
+    {
+      "path": "tests/marketplace-v2-real-rpc.sql",
+      "sha": "026004c7fdfd30a52708c479038df662b1af02db"
+    },
+    {
+      "path": "tests/marketplace-v2-real-schema.sql",
+      "sha": "10d66e6f46364cfa6f6bafb5a3989a631a805d48"
+    },
+    {
+      "path": "tests/marketplace-v2-real-security.sql",
+      "sha": "4ecd4768a38a0128622b80f86cf1ea7b68a33bb1"
+    },
+    {
+      "path": "tests/marketplace-v2-scoped-rls.sql",
+      "sha": "aa8d7a3bfc08ff324e99ff6e60a97d8514e213bf"
+    },
+    {
+      "path": "tests/marketplace-v2-unsplit-reference.mjs",
+      "sha": "247faa31100a547e952baee430644b4f35292f7a"
+    },
+    {
+      "path": "tests/marketplace-v2-unsplit-reference.test.mjs",
+      "sha": "322bc7da3dd4dfcc282fcd4cf5d81a96e8fdbdea"
+    },
+    {
+      "path": "tests/merchandise-synthetic-cart-browser.cjs",
+      "sha": "a4852af2642b7430ea3b9b5a6b8be6190e583f05"
+    }
+  ],
+  "feature_candidates": [
+    {
+      "path": ".github/workflows/marketplace-literary-prelaunch-proof.yml",
+      "sha": "2bd33c45e8b045932a523cca8f0be33fee17d36a"
+    },
+    {
+      "path": ".github/workflows/marketplace-synthetic-tests.yml",
+      "sha": "4699c5766c153897551978bfd3ea05384738a6b6"
+    },
+    {
+      "path": ".github/workflows/marketplace-v2-postgres-smoke.yml",
+      "sha": "02d3863f05de45f44508909ac6865b245e575ad3"
+    },
+    {
+      "path": ".github/workflows/marketplace-v2-staging-http-gate.yml",
+      "sha": "71312ceaa0627fbfa7b598daf8ca8c282bdaf980"
+    },
+    {
+      "path": ".github/workflows/marketplace-v2-staging-positive-identity.yml",
+      "sha": "01433b2a53f6bc219c2e88be901c4809abae1b06"
+    },
+    {
+      "path": ".github/workflows/marketplace-v2-unsplit-reference.yml",
+      "sha": "f626304daa97612448e19919facac1ab131222ec"
+    },
+    {
+      "path": ".github/workflows/merchandise-synthetic-cart-browser.yml",
+      "sha": "4165803aedb5a84d1bc2764300126864da1a6a00"
+    },
+    {
+      "path": "admin-v3/core/navigation.js",
+      "sha": "14a1caa1777e1af2ffb404724e74d434c095c25e"
+    },
+    {
+      "path": "assets/data/marketplace-catalog.json",
+      "sha": "8a3084ed652acbd00f3716b7a855a3a4ffd89094"
+    },
+    {
+      "path": "assets/data/marketplace-digital-first-two-prelaunch.json",
+      "sha": "613da8318cf7c9e3a38b254eab84b4a1b2d951ff"
+    },
+    {
+      "path": "assets/data/marketplace-literary-delivery-prelaunch.json",
+      "sha": "04007b590356e88eec7acd02aab2c36d61217036"
+    },
+    {
+      "path": "assets/data/merchandise-catalog.json",
+      "sha": "7539ff3ba4a40a736f90a00bc5567ef24024b6af"
+    },
+    {
+      "path": "assets/js/governance-i18n.js",
+      "sha": "722481e33bd23ab8e124d6b12042d3bfa97c8dcf"
+    },
+    {
+      "path": "assets/js/i18n.js",
+      "sha": "abe9bbbaed66a8ec418c412547401e948fca86aa"
+    },
+    {
+      "path": "assets/js/layout.js",
+      "sha": "de4de350686aa36c019626b8116917ce26781d6b"
+    },
+    {
+      "path": "assets/js/marketplace-cart.js",
+      "sha": "507fb986433da7204d0e036136f83c676736c57b"
+    },
+    {
+      "path": "assets/js/marketplace-catalog.js",
+      "sha": "f120ca0c0488179c9b64eea2b74821e70f61479f"
+    },
+    {
+      "path": "assets/js/marketplace-digital-delivery-readiness.js",
+      "sha": "1719ec64727dd35237b830b8102073df136755cf"
+    },
+    {
+      "path": "assets/js/marketplace-digital-prelaunch-adapter.js",
+      "sha": "9dc26519fdab2a4e4df6de45d3aea5f0c0399e5d"
+    },
+    {
+      "path": "assets/js/marketplace-digital-publication-policy.js",
+      "sha": "704065347b44b266a8c91e6e8833a691d338437e"
+    },
+    {
+      "path": "assets/js/marketplace-selection.js",
+      "sha": "6c7ac0dc61f112e1bf108ef6e223646dc9ca39a3"
+    },
+    {
+      "path": "assets/js/marketplace-synthetic-order.js",
+      "sha": "1f150220eb7e226c670134396681d5b638d011ee"
+    },
+    {
+      "path": "assets/js/marketplace-unified-demo-cart.js",
+      "sha": "78006aaaf7834842e2025895a22cdb95096a7069"
+    },
+    {
+      "path": "assets/js/marketplace-v2-bridge.js",
+      "sha": "08c9d5bbcc5a7f96ec57b31b7f7ef498a6a732a8"
+    },
+    {
+      "path": "assets/js/merchandise-catalog.js",
+      "sha": "957863fbea231ce968604087c90c59574f407036"
+    },
+    {
+      "path": "assets/js/navigation.js",
+      "sha": "f5f3bd5145ce39c5a6cdda9fb28d868227f9a8bf"
+    },
+    {
+      "path": "assets/js/producer-publication-policy-v1-synthetic.js",
+      "sha": "46a830603403c2eef060bd3f10a9684ea7dfd56e"
+    },
+    {
+      "path": "docs/ec-marketplace-staged-integration-contract.md",
+      "sha": "3775f2139f3c25d6020e5ab74431e4c6149fce3c"
+    },
+    {
+      "path": "docs/ec-marketplace-synthetic-mvp-closeout.md",
+      "sha": "9af638495894fead1630d5469e7a8900348bed2f"
+    },
+    {
+      "path": "docs/ec-marketplace-transparent-cost-policy-draft.md",
+      "sha": "f0d6ff1af4cab7a2407d473efecd0458ca2e4c17"
+    },
+    {
+      "path": "docs/ec-wallet-72-hour-launch-gates.md",
+      "sha": "2e9eec295c240a313eef7a41c364be651eaf6e2e"
+    },
+    {
+      "path": "docs/ec-wallet-ledger-contract.md",
+      "sha": "22b2bd432b1e5f95b2045c2a8be0c5faa221bab0"
+    },
+    {
+      "path": "docs/governance-v11a-council-role-allocation.md",
+      "sha": "a9ab01f044494b95f4df285362d1eba0b6260251"
+    },
+    {
+      "path": "docs/marketplace-d1-engine-audit.md",
+      "sha": "ff18833c4bdb4f97a94d221da7788b6906a500af"
+    },
+    {
+      "path": "docs/marketplace-d2-review-and-acceptance.md",
+      "sha": "c4d4fdbc08b241fb33d6fbe9f104125ec2ea7658"
+    },
+    {
+      "path": "docs/marketplace-digital-prelaunch-acceptance.md",
+      "sha": "282c92525388a9192e0f9cdf4d306780db431c86"
+    },
+    {
+      "path": "docs/marketplace-literary-source-to-edition-audit.md",
+      "sha": "0522a8053c72683c724b0c9e517297330a5a1891"
+    },
+    {
+      "path": "docs/marketplace-merchandise-ec-consolidated-audit-2026-10-17.md",
+      "sha": "4b4898d7acaac702a2760701f21f2e57b7a7e420"
+    },
+    {
+      "path": "docs/marketplace-merchandise-production-readiness-gates.md",
+      "sha": "698a44108d71e90e7fbd4d805262d477674f05bd"
+    },
+    {
+      "path": "docs/marketplace-multi-item-staging-schema-design.md",
+      "sha": "3884b6f3750a8a887b842d609a3ba422d230660c"
+    },
+    {
+      "path": "docs/marketplace-multi-store-architecture.md",
+      "sha": "0f88d540d3dbe60180714b06985138ea0f7de3df"
+    },
+    {
+      "path": "docs/marketplace-staging-existing-schema-audit.md",
+      "sha": "3e26f2d74f1a114d454d31fe9e78bc57ae88f85e"
+    },
+    {
+      "path": "docs/marketplace-staging-security-audit.md",
+      "sha": "b12ad2a85868243a6077d686c6c999130dd159ae"
+    },
+    {
+      "path": "docs/marketplace-storefront-read-model.md",
+      "sha": "3b5088ee3f0daa97482644f501dbc62fdfd1be80"
+    },
+    {
+      "path": "docs/marketplace-v2-acceptance-test-matrix.md",
+      "sha": "615de0bf7630d17b26ffc1609fade58ef9d9619a"
+    },
+    {
+      "path": "docs/marketplace-v2-allocation-rounding-test-vectors.md",
+      "sha": "ff4b1d891f0bea54d5978e53a60bb259f2597b61"
+    },
+    {
+      "path": "docs/marketplace-v2-atomic-checkout-contract.md",
+      "sha": "ba537667c7c9ca7ddb235b170518ac4151c913b9"
+    },
+    {
+      "path": "docs/marketplace-v2-consolidated-closure-audit-2026-10-18.md",
+      "sha": "f053a900462794905efb60893fb034beef9dd4c9"
+    },
+    {
+      "path": "docs/marketplace-v2-demo-cart-storage-eligibility-audit.md",
+      "sha": "a4294676861959982a6a318c2699661a29756eb8"
+    },
+    {
+      "path": "docs/marketplace-v2-ec-ledger-debit-reversal-contract.md",
+      "sha": "887092e76015b53424ae576092379f45ecb6fa0b"
+    },
+    {
+      "path": "docs/marketplace-v2-final-test-gate-2026-10-19.md",
+      "sha": "0a93c82c3adc931ea404402be75e6b7923e10245"
+    },
+    {
+      "path": "docs/marketplace-v2-frontend-integration-boundary-audit.md",
+      "sha": "e98f8c0219ccbdbac9b9a7a663634f3ca42078bb"
+    },
+    {
+      "path": "docs/marketplace-v2-github-ec-integration-audit.md",
+      "sha": "2941509ae60a3287a391af8e1ff61e9ac1828a55"
+    },
+    {
+      "path": "docs/marketplace-v2-global-lock-order-and-seller-concurrency.md",
+      "sha": "56968caad76b2c7b361ec0b8b7da96169583bbe6"
+    },
+    {
+      "path": "docs/marketplace-v2-independent-staging-catalog-contract.md",
+      "sha": "60f7f2c836c1db1575291775416b783b25bb877a"
+    },
+    {
+      "path": "docs/marketplace-v2-integration-blockers-and-activation-gates.md",
+      "sha": "fb9b9e780ede2e1bb16d5cfb71c3af677b8ccbb9"
+    },
+    {
+      "path": "docs/marketplace-v2-isolated-journal-review-gates-2026-10-19.md",
+      "sha": "b935b866a6000ef1cf5ff175bf758bbde12ba532"
+    },
+    {
+      "path": "docs/marketplace-v2-isolated-order-inventory-schema-contract-2026-10-19.md",
+      "sha": "f77f6cc14916a9e7b6ce1b11c8ca6b74c9ab282d"
+    },
+    {
+      "path": "docs/marketplace-v2-isolated-synthetic-journal-architecture-2026-10-19.md",
+      "sha": "2112ad3f82f2b03accbb4aa60088c983b649770f"
+    },
+    {
+      "path": "docs/marketplace-v2-ledger-constraints-readonly-2026-10-19.md",
+      "sha": "5695e4409bb31b8e7124f1bcbf3c87f73ce700da"
+    },
+    {
+      "path": "docs/marketplace-v2-ledger-integrity-verification-plan.md",
+      "sha": "c424d4430441863a2d41b0628141b6fef2e85616"
+    },
+    {
+      "path": "docs/marketplace-v2-ledger-namespace-review.md",
+      "sha": "ab6242264066b224f260cee84df69a11cb550fa5"
+    },
+    {
+      "path": "docs/marketplace-v2-ledger-write-isolation-architecture.md",
+      "sha": "caa750faede4558dac971ae378ff488b23210c1e"
+    },
+    {
+      "path": "docs/marketplace-v2-limited-privilege-rpc-contract.md",
+      "sha": "1226bef476eb90807a67379d97137afa9711f833"
+    },
+    {
+      "path": "docs/marketplace-v2-preinstall-verification-package.md",
+      "sha": "f2543f6724ad20152b87a6152c294078fed937ec"
+    },
+    {
+      "path": "docs/marketplace-v2-reporting-compatibility-audit.md",
+      "sha": "d4f9c10ebc361b14c31a52839199a3e868bcc2e0"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-catalog-schema-gap-review.md",
+      "sha": "51d492c6b05f98562740c45e38ed0b396dc44b33"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-checkout-cancellation-source-audit.md",
+      "sha": "18bf760e361e7231cbbd107028cd6c26ad4d65dc"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-migration-assembly-and-test-plan.md",
+      "sha": "b0cffc059d8c3d2a2ed3253d3dc4eda8f75f8f43"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-positive-auth-test.md",
+      "sha": "9df6aa5f1f671bd5c1ed585997db0a93e8a83f46"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-readonly-schema-reality-2026-10-19.md",
+      "sha": "5a068102571e81556a66ff9fd56ca173cade3fef"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-rls-rpc-boundary-audit.md",
+      "sha": "21099443a4ebf3c8f4f917bc1dbbe028339fbde2"
+    },
+    {
+      "path": "docs/marketplace-v2-staging-rollback-and-test-runbook.md",
+      "sha": "6532f1b6b81d7d0a94a83143ff33bf7589c035b8"
+    },
+    {
+      "path": "docs/marketplace-v2-stock-reservation-concurrency-contract.md",
+      "sha": "353d888974b492fd0af6d57de1b51a71d18e1729"
+    },
+    {
+      "path": "docs/marketplace-v2-synthetic-ledger-reconciliation-contract-2026-10-19.md",
+      "sha": "28de1a7f01f872a3214644610a952d1de23ae52c"
+    },
+    {
+      "path": "docs/marketplace-v2-unsplit-postgresql-rpc-acceptance-contract-2026-10-19.md",
+      "sha": "4fba4fc000e1fc9e7095891e2496ea043a7ca6f9"
+    },
+    {
+      "path": "docs/marketplace-v2-unsplit-rpc-isolated-postgres-test-plan-2026-10-19.md",
+      "sha": "09755fb124bde061bb27125dd06868baec3f301a"
+    },
+    {
+      "path": "docs/marketplace-v2-unsplit-test-only-policy-2026-10-18.md",
+      "sha": "78cf10f956325458667542f3ac3798c49ee868af"
+    },
+    {
+      "path": "docs/marketplace-v2-wallet-locking-audit.md",
+      "sha": "2ac04de642ff1c5f638a970c6db19d06b4dd2731"
+    },
+    {
+      "path": "docs/merchandise-public-catalog-access.md",
+      "sha": "8815dd0b4681b5ae831d9a9bd67058fa6f747110"
+    },
+    {
+      "path": "docs/sql/marketplace-digital-d2-staging-schema.sql",
+      "sha": "0367f59b64259b83411fbd499ba1279664d49727"
+    },
+    {
+      "path": "docs/sql/marketplace-digital-d3-public-read-staging.sql",
+      "sha": "11af6430ed416e07b3a02071c88aef9861fa65f2"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-multi-item-v2.DRAFT.sql",
+      "sha": "575d68e2a235979a99f26082aaa9de2cf4c9215b"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-allocation-reconciliation.DRAFT.sql",
+      "sha": "4fb3536e90e0504e1f7dbb48da52b2fec70c29e2"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-allocation-transition-guards.DRAFT.sql",
+      "sha": "4ef1e39d51ae310370c3414bcc478bd96ed2fa11"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-atomic-cancel.DRAFT.sql",
+      "sha": "2367030ce84d688b2209eac9901e5db00d5c4448"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-atomic-checkout.DRAFT.sql",
+      "sha": "64ac36ae65982d4d7138c9edab6ca6811f1efba8"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-cart-normalization.DRAFT.sql",
+      "sha": "66d9ce501ce35462ebd6148fed59ddefa79dadd5"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-consolidated-integrity-guards.DRAFT.sql",
+      "sha": "32c76834ecc6bd41ef3826a053a50007d77f0da7"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-independent-catalog.DRAFT.sql",
+      "sha": "0ea3cd571887eb16c99f1d32355074cabc72ea29"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-integrity-guards.DRAFT.sql",
+      "sha": "69ce76607c109d8753cd30ffa702e53784bce91d"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-ledger-event-reconciliation.DRAFT.sql",
+      "sha": "2170eb40762df12a143db7a436711e67aa4ba3e9"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-order-lifecycle-guards.DRAFT.sql",
+      "sha": "491d77f2405e45d8090a31e6bf18fd502d8d08f8"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-reservation-transition-guards.DRAFT.sql",
+      "sha": "946cffe0c43e8e186e2a44e343596eaf62f2c0d0"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-rpc-access-guards.DRAFT.sql",
+      "sha": "fcff7ccc9dde4bdb717d698452c6194e4d7de484"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-seller-allocations.DRAFT.sql",
+      "sha": "5d70091de134e0b93b529267732152395c16fa9e"
+    },
+    {
+      "path": "docs/sql/marketplace-staging-v2-unsplit-clearing.DRAFT.sql",
+      "sha": "c75e5e66debbc3b8da31ada9813e2f6bcc9816d5"
+    },
+    {
+      "path": "docs/sql/marketplace-v2-isolated-synthetic-wallet-journal.REVIEW.sql",
+      "sha": "2c666d152bb8605f60d26c5dd2540a82048e21d6"
+    },
+    {
+      "path": "ec-checkout-test.html",
+      "sha": "f172a8a91e2c59d6a68eac86c712839e5ce2c99b"
+    },
+    {
+      "path": "ec-wallet-preview.html",
+      "sha": "34ec9b76d891ca701daffff8038116bbb0bbe47d"
+    },
+    {
+      "path": "locales/ar/pages/marketplace-demo.json",
+      "sha": "76416fbe4ec095976448e41275774cfd9f1ede84"
+    },
+    {
+      "path": "locales/ar/pages/marketplace.json",
+      "sha": "0618213ea5bc21f4a0a6cb12628cc9e2bfb68a70"
+    },
+    {
+      "path": "locales/ar/pages/merchandise.json",
+      "sha": "4404408061d196f6b7a97e9e7db4e5bff9fed1e1"
+    },
+    {
+      "path": "locales/de/pages/marketplace-demo.json",
+      "sha": "2566acdc2888e6cf513953086adfe1c560661fdc"
+    },
+    {
+      "path": "locales/de/pages/marketplace.json",
+      "sha": "00165a2730b8a9990313b5f9343a9b2ba5220a28"
+    },
+    {
+      "path": "locales/de/pages/merchandise.json",
+      "sha": "0cb66bade66b549f1902a3fa026c275cd65dcbb3"
+    },
+    {
+      "path": "locales/en/pages/marketplace.json",
+      "sha": "4c42a440e3898ea38500bcd942280b17796b280c"
+    },
+    {
+      "path": "locales/en/pages/merchandise.json",
+      "sha": "5da07bc0dd9fb90cb24d0b0c99de15a54a9ae30c"
+    },
+    {
+      "path": "locales/es/pages/marketplace-demo.json",
+      "sha": "e5eac37b801a4beadd7b6ad8933b36a7f9571e7c"
+    },
+    {
+      "path": "locales/es/pages/marketplace.json",
+      "sha": "7df9b92afa91d7772b7250892ac0f5a41262b332"
+    },
+    {
+      "path": "locales/es/pages/merchandise.json",
+      "sha": "3b1ce3262e28c963b4c43cbd39986ca15d577940"
+    },
+    {
+      "path": "locales/fr/pages/marketplace-demo.json",
+      "sha": "55186b3536ab864e00de6e0495c4ded3d92a7eb0"
+    },
+    {
+      "path": "locales/fr/pages/marketplace.json",
+      "sha": "a3e55fc51305685f97bdb5f03538adcb62894fef"
+    },
+    {
+      "path": "locales/fr/pages/merchandise.json",
+      "sha": "f250bf6f3abb2f6daaa0b796e631c8bb80b55518"
+    },
+    {
+      "path": "locales/pt/pages/marketplace-demo.json",
+      "sha": "cb41438b0215ab3342b2616635c37222ddf68b25"
+    },
+    {
+      "path": "locales/pt/pages/marketplace.json",
+      "sha": "db1634a062f9297ffd74f9ced555d139ab99a910"
+    },
+    {
+      "path": "locales/pt/pages/merchandise.json",
+      "sha": "410872a16e1f01a05a7434148678baa2e9fcbc3a"
+    },
+    {
+      "path": "locales/ru/pages/marketplace-demo.json",
+      "sha": "4aea18e003b8af054d950cd4f8e6c1a3ee0fac83"
+    },
+    {
+      "path": "locales/ru/pages/marketplace.json",
+      "sha": "25262c3232919ea027d5ab2fed901d9fecee61fd"
+    },
+    {
+      "path": "locales/ru/pages/merchandise.json",
+      "sha": "cd71b201fc374a971df1bce2bcb45960fe689705"
+    },
+    {
+      "path": "locales/tr/pages/marketplace-demo.json",
+      "sha": "c23f1e89a39422f9822e111c2146b832d06da7bf"
+    },
+    {
+      "path": "locales/tr/pages/marketplace.json",
+      "sha": "ea58bddd01ab0a7cffe5e7f186f47423faa2c43f"
+    },
+    {
+      "path": "locales/tr/pages/merchandise.json",
+      "sha": "16d41147c6d9f69c1275d0acc1240b8458525b2d"
+    },
+    {
+      "path": "locales/zh/pages/marketplace-demo.json",
+      "sha": "2aaf5ffa687ddf4d3fbcf8310a458f3a2c7fa893"
+    },
+    {
+      "path": "locales/zh/pages/marketplace.json",
+      "sha": "36e355856339a49b6faea73ff0bd3a634749e725"
+    },
+    {
+      "path": "locales/zh/pages/merchandise.json",
+      "sha": "9e62a5ab37ab04a89d4b5c4a3b92192bb0404c7e"
+    },
+    {
+      "path": "marketplace-digital-workflow-preview.html",
+      "sha": "fcef0e197b1c941fcd2d9ddc4501d1d6b8ce30df"
+    },
+    {
+      "path": "marketplace-literary-collection-preview.html",
+      "sha": "a514997940807a5dcb89407315cbcb4f56c88db1"
+    },
+    {
+      "path": "marketplace-merchandise-unified-preview.html",
+      "sha": "2b977c9087b605a97a4cdda39ea5f1b92ce4354e"
+    },
+    {
+      "path": "marketplace-v2-experience-preview.html",
+      "sha": "fc1d8fb54c3bfa5b254329141f083fcfd1a9fcac"
+    },
+    {
+      "path": "marketplace-v2-standalone-preview.html",
+      "sha": "ac4e59a4117fdcd340306cd53820ba30fed99827"
+    },
+    {
+      "path": "marketplace.html",
+      "sha": "49a46be3b388503d0c8177e6629dce251c1ac39e"
+    },
+    {
+      "path": "merchandise.html",
+      "sha": "90707a178c307937df6e8cc5aa884f32f5929a3b"
+    },
+    {
+      "path": "producer-end-to-end-v1-synthetic.html",
+      "sha": "7e4e62cd2a5a9014a295d06a36a322d79cb4f929"
+    },
+    {
+      "path": "producer-image-policy-integration-v1-synthetic-test.html",
+      "sha": "85e2f5aa8241b4b32957c70ca6a46866bd3e0d08"
+    },
+    {
+      "path": "producer-image-upload-v1-isolated-preview.html",
+      "sha": "36ee764ccb1f9ad62c616d946da4b83125ae9488"
+    },
+    {
+      "path": "producer-product-image-link-v1-synthetic-test.html",
+      "sha": "64f4e02ad1da5dfd8ab58ca5651bba1f821490ae"
+    },
+    {
+      "path": "producer-product-portal-v1.html",
+      "sha": "1551957e732661d893bdaebfd80d53a18eea95df"
+    },
+    {
+      "path": "producer-role-policy-v1-synthetic-test.html",
+      "sha": "0a1ce2a15139df825663836da56de7c055d2c4d5"
+    },
+    {
+      "path": "producer-storefront-handoff-v1-synthetic.html",
+      "sha": "b9e5ead4a5f3b09f80bbcbe2138e434d0d1a1423"
+    },
+    {
+      "path": "producer-storefront-v1-synthetic-preview.html",
+      "sha": "3ade0664ee8c13326712f0e23163fc23939db411"
+    },
+    {
+      "path": "producer-unified-flow-v1-synthetic-test.html",
+      "sha": "5fc5cf8dd88ff307ccb7909f3c5c0fbca346f33e"
+    },
+    {
+      "path": "scripts/build_shorter_than_others_ebooks.py",
+      "sha": "5fa6c82a15006d67e2f4a14a7fc801a538e5141a"
+    },
+    {
+      "path": "scripts/check-marketplace-v2-draft-safety.mjs",
+      "sha": "5efe98251b590081e89f86de64ca7a2d9d912778"
+    },
+    {
+      "path": "scripts/check-marketplace-v2-unsplit-integration.mjs",
+      "sha": "681511ebbe0be4d00e1ac33902aec0beb7ed7dbe"
+    },
+    {
+      "path": "sections/marketplace/collections.html",
+      "sha": "d6309b3fd23a973a9da281ab1e5c999dad22bebb"
+    },
+    {
+      "path": "sections/marketplace/cta.html",
+      "sha": "2e3ca238a9c30beb0bb43ec0ea6dc968b6aa2bdf"
+    },
+    {
+      "path": "sections/marketplace/economy.html",
+      "sha": "61c0571a1a30aaeb7d1ba6f75d246a3a2d1b3a10"
+    },
+    {
+      "path": "sections/marketplace/featured.html",
+      "sha": "d326f227a0ce4db60e1a5ed5f01787dedbc7bb60"
+    },
+    {
+      "path": "sections/marketplace/hero.html",
+      "sha": "f49bbfca583a4038abb370d77259287510722e5c"
+    },
+    {
+      "path": "sections/marketplace/library.html",
+      "sha": "825959ce7eba7c518af633ab7f62d5ce6066a3d9"
+    },
+    {
+      "path": "sections/marketplace/products.html",
+      "sha": "8c32b07421e72e8e45f23b135d78ec8d88c64f4e"
+    },
+    {
+      "path": "sections/marketplace/search.html",
+      "sha": "bf55487e3a0c2a63d84c19341c2577bd790dfdc5"
+    },
+    {
+      "path": "sections/marketplace/section-01.html",
+      "sha": "87021881c92544b0023a59db3f65f0694befba2c"
+    },
+    {
+      "path": "sections/marketplace/section-02.html",
+      "sha": "4a8098d20bc3a2f0b0a36178d6c63bedf291851d"
+    },
+    {
+      "path": "sections/marketplace/section-03.html",
+      "sha": "f5bd13b996e470f0ed3300269d5d44ff06223300"
+    },
+    {
+      "path": "sections/marketplace/storefronts.html",
+      "sha": "edb5ce26f9a674c00ecc41ee04e8471b094d26a6"
+    },
+    {
+      "path": "sections/marketplace/stores.html",
+      "sha": "83139e986d6ad6918a7d4ae5c1fb6c7bd11d8c4d"
+    },
+    {
+      "path": "sections/merchandise/cta.html",
+      "sha": "05b91f30b033067461d4607f1737f598b68b4aac"
+    },
+    {
+      "path": "sections/merchandise/hero.html",
+      "sha": "28d8a928f12ea522bcf2ebf73b5544e00174edfc"
+    },
+    {
+      "path": "sections/merchandise/products.html",
+      "sha": "e6afa095c65b4add6028ba8eb1a8efc0c4a35207"
+    },
+    {
+      "path": "sections/merchandise/section-01.html",
+      "sha": "1bdfea2a343c3ef0e4aed73b217c568ab346f85f"
+    },
+    {
+      "path": "sections/merchandise/section-02.html",
+      "sha": "23a44f8031fecaf55a0f8d14bf4aa768c2121183"
+    },
+    {
+      "path": "sections/merchandise/section-03.html",
+      "sha": "a8235c922e56d96d12ce42bc0bab0571e3639bde"
+    },
+    {
+      "path": "storefront.html",
+      "sha": "c4f221fc7d0edd42129fe2b530467cdb4f9f514b"
+    },
+    {
+      "path": "supabase/migrations/20261013000400_public_merchandise_catalog_projection.sql",
+      "sha": "ee3dfe07fa59d1b318dc5b94ea32702535bcedde"
+    },
+    {
+      "path": "supabase/migrations/20261013000500_create_marketplace_storefront_foundation.sql",
+      "sha": "f15c69385ccb709e31b8f8878dd3dbeb5168c901"
+    },
+    {
+      "path": "supabase/migrations/20261013000600_enforce_marketplace_store_product_ownership.sql",
+      "sha": "ace5ddcf27429ac8a5e69c5a9f500ce1a5606e14"
+    },
+    {
+      "path": "supabase/migrations/20261013000700_public_marketplace_storefront_projection.sql",
+      "sha": "06fbf45e490eed0e1f166ca3155629fecbe9edba"
+    },
+    {
+      "path": "tests/marketplace-cart.test.js",
+      "sha": "f45a5ce75ba7c3d5ef8594204843cdcf4a0d7db8"
+    },
+    {
+      "path": "tests/marketplace-catalog-cart-integration.test.js",
+      "sha": "9805642a8b93e60dbec6bdd20b31f78883707633"
+    },
+    {
+      "path": "tests/marketplace-digital-d3-contract.test.js",
+      "sha": "5423b981afa100813e0ffd9e02c28b7746be256f"
+    },
+    {
+      "path": "tests/marketplace-digital-publication-policy.test.js",
+      "sha": "a3c14278d2f25c0e35a6b29ea44dd259020433ee"
+    },
+    {
+      "path": "tests/marketplace-language-switch-contract.test.js",
+      "sha": "e3bc23d1cf73952882af164e6ce73567dda4105e"
+    },
+    {
+      "path": "tests/marketplace-merchandise-consistency.test.js",
+      "sha": "4a243cfc5f1f26625e5cf6964f069247e87f86e0"
+    },
+    {
+      "path": "tests/marketplace-selection.test.js",
+      "sha": "0f916957482ec99f1f53ce7e0bcb981d1460b339"
+    },
+    {
+      "path": "tests/marketplace-single-demo-boundary.test.js",
+      "sha": "6dfd95014914bf64897bdd647f35dde26b63cc7d"
+    },
+    {
+      "path": "tests/marketplace-synthetic-order.test.js",
+      "sha": "8558c10164acda0cb669423fabb03cb7a432c624"
+    },
+    {
+      "path": "tests/marketplace-unified-demo-cart.test.js",
+      "sha": "c0b3fc83192c2c2ea71b6b41659b64d72a1defb9"
+    },
+    {
+      "path": "tests/marketplace-v2-bridge.test.mjs",
+      "sha": "e7159de3033ea734389242864c7c20962af2ff8a"
+    },
+    {
+      "path": "tests/marketplace-v2-draft-isolation.test.js",
+      "sha": "8f6e2b308366e35a6adee0655a87ebd27f3244b0"
+    },
+    {
+      "path": "tests/marketplace-v2-foreign-cancel.sql",
+      "sha": "c8ff15333d2e8cc5f33030af485ca2b6f274f28d"
+    },
+    {
+      "path": "tests/marketplace-v2-least-privilege.sql",
+      "sha": "127f0a881bdc21bc887845ea5c0e1041a670fcbe"
+    },
+    {
+      "path": "tests/marketplace-v2-order-ownership-rls.sql",
+      "sha": "a2209ef0c6ee9ab684b5285c25ddd07b6cc8c84c"
+    },
+    {
+      "path": "tests/marketplace-v2-postgres-cancel-race.sh",
+      "sha": "7cd06f685b8e94e330538d16aab9bc13fe8450d2"
+    },
+    {
+      "path": "tests/marketplace-v2-postgres-concurrency.sh",
+      "sha": "e0f6cb454e0ae115cb472796d84c184042ab7789"
+    },
+    {
+      "path": "tests/marketplace-v2-postgres-multicart.sql",
+      "sha": "b242b544411de0a3639cb4d5844289d7b76172ba"
+    },
+    {
+      "path": "tests/marketplace-v2-postgres-smoke.sql",
+      "sha": "ad2088fd20c19b952d45d0bea368e7cc41e70bad"
+    },
+    {
+      "path": "tests/marketplace-v2-real-auth-boundary.sql",
+      "sha": "e1424c83fcf9f5e4976005b5b2c0f6d5e00f0f6a"
+    },
+    {
+      "path": "tests/marketplace-v2-real-jwt-boundary.sql",
+      "sha": "6a786a45355f26cd5321fe0bf8f52f85edfe4d3a"
+    },
+    {
+      "path": "tests/marketplace-v2-real-rpc.sql",
+      "sha": "026004c7fdfd30a52708c479038df662b1af02db"
+    },
+    {
+      "path": "tests/marketplace-v2-real-schema.sql",
+      "sha": "10d66e6f46364cfa6f6bafb5a3989a631a805d48"
+    },
+    {
+      "path": "tests/marketplace-v2-real-security.sql",
+      "sha": "4ecd4768a38a0128622b80f86cf1ea7b68a33bb1"
+    },
+    {
+      "path": "tests/marketplace-v2-scoped-rls.sql",
+      "sha": "aa8d7a3bfc08ff324e99ff6e60a97d8514e213bf"
+    },
+    {
+      "path": "tests/marketplace-v2-unsplit-reference.mjs",
+      "sha": "247faa31100a547e952baee430644b4f35292f7a"
+    },
+    {
+      "path": "tests/marketplace-v2-unsplit-reference.test.mjs",
+      "sha": "322bc7da3dd4dfcc282fcd4cf5d81a96e8fdbdea"
+    },
+    {
+      "path": "tests/merchandise-synthetic-cart-browser.cjs",
+      "sha": "a4852af2642b7430ea3b9b5a6b8be6190e583f05"
+    }
+  ]
+}
