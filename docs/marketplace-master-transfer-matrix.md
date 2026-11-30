@@ -1,6 +1,6 @@
 # Echoes Marketplace · Merchandise · EC — Ana aktarım ve kabul matrisi
 
-Sürüm 0.1 — 30 Kasım 2026. **Çalışma belgesi; nihai denetim veya satış onayı değildir.**
+Sürüm 0.2 — 30 Kasım 2026. **Çalışma belgesi; nihai denetim veya satış onayı değildir.**
 
 Kaynak main: 7c086133690e9037e0b6e83e1cb845c19720836c; feature: dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc; kabul edilmiş önizleme: c4f1c02ce229f9cdf6f40f861286950347370ac9. Kaynaklar: https://github.com/echoesofhumanity/Echoes-5/tree/7c086133690e9037e0b6e83e1cb845c19720836c ve https://github.com/echoesofhumanity/Echoes-5/tree/dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc. FEATURE: öneki ikinci kaynağı belirtir. Aşağıdaki durumlar önceki kaynak incelemeleri ve kullanıcı kabulüne dayanır; bu commit ile test çalıştırılmadı.
 
@@ -50,3 +50,21 @@ Echoes-5 main, Admin V3, yedekler, Oracle, radyo, yönetim kurulu ve üretim ver
 - [ ] Kullanıcı kabulü; bundan sonra V4.7.5 ve sonraki uygulama işleri.
 
 Bir sonraki denetim: feature dijital yayın/teslimat SQL ve JS dosyaları, test dalı farkları, ardından kalan SQL ve görsel düzeltme dalları. Her yeni bulgu bu matrise işlenir. Durumlar: tasarım, kod, fixture test, staging test, kullanıcı kabulü ve üretim onayı ayrı tutulur.
+
+## V0.2 — Dijital yayın ve teslimat ayrıntılı kabul paketi
+Kaynak sabiti: dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc. İncelenen JS: marketplace-digital-publication-policy.js, marketplace-digital-delivery-readiness.js, marketplace-digital-prelaunch-adapter.js. Sözleşme: docs/marketplace-digital-prelaunch-acceptance.md. D3 SQL taslağı yürütülmemiştir.
+
+| ID | Korunacak kural | Kabul |
+|---|---|---|
+| D01 | draft→submitted→reviewed→approved→published; pause, withdraw, reject, revise geçişleri | Geçersiz geçiş reddi |
+| D02 | Creator yalnız kendi kaydını submit/withdraw/revise; reviewer ve publisher kendi eserini onaylayamaz | Yabancı ve öz onay reddi |
+| D03 | Doğrulanmış üretici, yayın rızası, hak incelemesi, İngilizce lokalizasyon, onaylı preview, private deliverable, lisans, bölge; yayın için mağaza published | Her eksik koşul ayrı reddedilir |
+| D04 | Ürün-manifest kimliği eşleşir; hak onayı, lisans, bölge, private storage, server_entitlement_only, malware scan passed, file review approved | Her eksik alan ready=false; checkout daima false |
+| D05 | Kitap PDF ve EPUB, private object key, 64 küçük hex SHA256, pozitif güvenli byte sayısı, doğru MIME | Bozuk format/hash/boyut reddi; diğer dijital türlerde format politikası ayrıca tasarlanır |
+| D06 | Public view security_invoker + security_barrier; published listing/store, creator verified/consent, EN localization, preview ve deliverable, checkout false; store/creator eşleşmesi | Draft/paused/withdrawn/uygunsuz sahiplik görünmez |
+| D07 | D3 view PUBLIC/anon/authenticated revoke; ayrı least-privilege endpoint gerekir; private object key, rights evidence, private subject ID gizli | Doğrudan erişim reddi, gizli alan sızıntısı yok |
+| D08 | Mevcut katalog/seçim/sepet/sipariş modüllerini kullan; lisans adet sınırı; gerçek ödeme kapalı | Ortak hesaplama, 1–99 yalnız lisans izinliyse; duplicate/cancel |
+| D09 | Buyer library, receipt preview, support/refund, entitlement expiry/revocation, kısa ömürlü özel URL ve erişim audit | Yetkisiz indirme reddi; GitHub Pages özel teslimat değildir |
+| D10 | D1 audit, D2 schema, D3 projection, D4 detail, D5 cart, D6 library, D7 languages/browser, D8 operations, D9 final live gate | D1–D8 checkout false; D9 explicit approval + G1–G10 |
+
+Mevcut preview sentetik sepeti gerçek yetki değildir. Yeni ortak sepet motoru ile orijinal D1 yeniden kullanım şartı arasındaki fark açık entegrasyon borcudur. Gerçek ödeme, hak ve teslimat kapıları tamamlanmadan açılmaz. Bu revizyon kaynak incelemesidir, test çalıştırılmadı.
