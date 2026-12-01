@@ -1,6 +1,6 @@
 # Echoes Marketplace · Merchandise · EC — Ana aktarım ve kabul matrisi
 
-Sürüm 0.3 — 30 Kasım 2026. **Çalışma belgesi; nihai denetim veya satış onayı değildir.**
+Sürüm 0.4 — 30 Kasım 2026. **Çalışma belgesi; nihai denetim veya satış onayı değildir.**
 
 Kaynak main: 7c086133690e9037e0b6e83e1cb845c19720836c; feature: dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc; kabul edilmiş önizleme: c4f1c02ce229f9cdf6f40f861286950347370ac9. Kaynaklar: https://github.com/echoesofhumanity/Echoes-5/tree/7c086133690e9037e0b6e83e1cb845c19720836c ve https://github.com/echoesofhumanity/Echoes-5/tree/dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc. FEATURE: öneki ikinci kaynağı belirtir. Aşağıdaki durumlar önceki kaynak incelemeleri ve kullanıcı kabulüne dayanır; bu commit ile test çalıştırılmadı.
 
@@ -98,3 +98,20 @@ Kaynak: Echoes-5 main 7c086133690e9037e0b6e83e1cb845c19720836c, docs/sql/marketp
 
 ### Kabul kanıtı
 F01–F13 için olumlu/olumsuz test, son birim iki alıcı, çift iptal, aynı wallet eşzamanlı debit, stale price, foreign cancel, rollback ve mutabakat zorunlu. Bu revizyonda test çalıştırılmadı. Sonraki adım: kalan schema/izole journal ve dal farklarının denetimi.
+
+## V0.4 — Bağımsız katalog, sipariş şeması ve izole EC journal
+Kaynak sabiti: Echoes-5 main 7c086133690e9037e0b6e83e1cb845c19720836c. Üç ek SQL dosyasının constraint, FK, erişim ve bütünlük hükümleri tarandı.
+
+| ID | Kaynak (docs/sql/) | Kabul şartı |
+|---|---|---|
+| S01 | marketplace-staging-v2-independent-catalog.DRAFT.sql | staging/test_only, verified seller bağlantısı, EC pozitif güvenli fiyat, negatif olmayan stok, revision, publication/rights/policy/fulfilment gates; legacy katalog değişmez |
+| S02 | marketplace-staging-multi-item-v2.DRAFT.sql | auth buyer FK, buyer+idempotency unique, 64 hex digest, EC güvenli total, created/cancelled, cancellation consistency |
+| S03 | aynı | product+seller composite FK, 1–99 qty, unit/subtotal güvenli ve arithmetic check, order/product unique; varyant anahtarı için genişletilecek |
+| S04 | aynı | order event reference unique, order/event_type unique, actor FK; geniş yaşam döngüsü için ayrı event tasarımı |
+| S05 | aynı | bir satır bir reservation, composite line/order/product FK, expiry>reserved_at, reserved/released/consumed, release/consume consistency; expiry otomatik release değildir |
+| S06 | marketplace-v2-isolated-synthetic-wallet-journal.REVIEW.sql | fixture buyer unique, opening/balance güvenli ve nonnegative, test_only; legacy wallet/ledger FK yok; opening immutable |
+| S07 | aynı | checkout_debit negatif, checkout_reversal pozitif, wallet/request_key unique, wallet/order/operation unique, journal immutable |
+| S08 | aynı | deferred balance ve order entries reconciliation; opening+sum journal=balance, tek debit/reversal; yanlış kanıtta rollback |
+| S09 | üç kaynak | RLS, doğrudan erişim revoke; izole journal FORCE RLS ve service_role revoke; TRUNCATE ve privileged owner ayrıca denetlenir |
+
+Açık farklar: bağımsız katalog stok alanı ürün bazlıdır; variant SKU ve stok gerekir. Taslak order status yalnız created/cancelled; teslimat, iade, dijital entitlement ve ödeme öncesi sipariş niyeti için ayrı güvenli yaşam döngüsü gerekir. Fixture wallet gerçek EC değildir. Üç taslak da kurulum onayı olmadan yürütülemez. V0.3 ile birlikte 16 SQL kaynağının ilgili hükümleri kayıtlıdır; tam migration/runtime testi yapılmadı. Sonraki denetim: geçmiş dalların diff ve test envanteri.
