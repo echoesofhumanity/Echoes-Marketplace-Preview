@@ -175,3 +175,20 @@ Sonraki kapı: iki izole test dalındaki fixture/test sözleşmelerini okuyup ka
 | T10 | marketplace-v2-two-buyer-rls | iki fixture identity yalnız kendi wallet/order/lines/reservation/journal/clearing; kimlik yoksa sıfır kayıt |
 
 Yeni açık fark: preview tek target alanı ile bağımsız iki yayın onayını temsil etmiyor; target bazlı approval/publication state ve revision bağını koru. Eski statik test storage yasağı izole fixture kapsamına aittir, yeni persistent demo için uyarlanmış güvenlik testi gerekir. Local JWT test kodu gerçek production doğrulaması değildir. SQL fixture ve CI run kanıtları henüz incelenmedi. Sonraki: fixture ve workflow incelemesi, ardından preview/main görsel ve dil davranış eşlemesi. Test çalıştırılmadı, uygulama kodu değişmedi.
+
+## V0.7 — Denetim kapanışı ve uygulama sırası
+Altı SQL fixture ve üç CI workflow ilgili hükümleri incelendi. Producer fixture: FORCE RLS, approved seller insert, reviewer/curator ayrı yetki, caller revision değişikliği yasak, target bazlı publication. V2 fixture: sekiz tablo, izole wallet/journal/clearing, checkout/cancel, replay ve stock/balance guards; local API wrapper auth kimliği, raw schema erişimi kapalı. CI: disposable PostgreSQL 17 ve local Supabase JWT testleri. Bu turda CI çalıştırılmadı; eski run sonuçları doğrulanmadı.
+
+Kullanıcı talebi: denetim döngüye dönüşmeyecek. Geniş kaynak taraması burada kapanır; açık fonksiyon eşlemesi ve test kanıtı ilgili uygulama paketi sırasında çözülür. Bu kapanış tüm işlevlerin eşleştiği iddiası değildir.
+
+| Sıra | Uygulama paketi | Kabul kapısı |
+|---|---|---|
+| 1 | V4.7.5 izole stok ve sipariş motoru, varyant kimliği | son birim, çok varyant, replay, stok/bakiye rollback, mevcut sepet regresyonu |
+| 2 | İzole EC debit/refund ve rezervasyon | tek iade, journal mutabakatı, expiry fail closed, gerçek EC yok |
+| 3 | Üretici/ürün/reyon bağımsız onayları ve görsel davranışları | revision, suspension, role, 6 görsel, cover, remove/replace/append, mevcut başarılı testler |
+| 4 | Dijital teslimat ve fiziksel sipariş takip | hak/lisans, entitlement, teslimat, iptal/iade |
+| 5 | Ortak EC satın alma arayüzü ve sağlayıcı sınırı | dört referans para birimi, verified webhook tasarımı, Academy/Media reuse, gerçek para kapalı |
+| 6 | Dokuz dil, storefront, portal/standalone ve mobil regresyon | canonical locale, RTL, Chrome/Safari, mevcut görsel kimlik |
+| 7 | İzole backend kabul ve nihai teslim | fixture/CI yeniden çalıştırma, güvenlik, açık üretim onayı |
+
+Her paket: tek değişiklik→test→commit; başarısız testte kök neden. Echoes-5 main, Admin V3, backup, Oracle, gerçek EC ve ödeme korunur. İlk paket için mevcut preview kodu okunarak yalnız gerekli modül geliştirilir; geniş denetim tekrarlanmaz.
