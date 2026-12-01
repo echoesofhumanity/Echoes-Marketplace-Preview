@@ -1,6 +1,6 @@
 # Echoes Marketplace · Merchandise · EC — Ana aktarım ve kabul matrisi
 
-Sürüm 0.4 — 30 Kasım 2026. **Çalışma belgesi; nihai denetim veya satış onayı değildir.**
+Sürüm 0.5 — 30 Kasım 2026. **Çalışma belgesi; nihai denetim veya satış onayı değildir.**
 
 Kaynak main: 7c086133690e9037e0b6e83e1cb845c19720836c; feature: dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc; kabul edilmiş önizleme: c4f1c02ce229f9cdf6f40f861286950347370ac9. Kaynaklar: https://github.com/echoesofhumanity/Echoes-5/tree/7c086133690e9037e0b6e83e1cb845c19720836c ve https://github.com/echoesofhumanity/Echoes-5/tree/dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc. FEATURE: öneki ikinci kaynağı belirtir. Aşağıdaki durumlar önceki kaynak incelemeleri ve kullanıcı kabulüne dayanır; bu commit ile test çalıştırılmadı.
 
@@ -115,3 +115,45 @@ Kaynak sabiti: Echoes-5 main 7c086133690e9037e0b6e83e1cb845c19720836c. Üç ek S
 | S09 | üç kaynak | RLS, doğrudan erişim revoke; izole journal FORCE RLS ve service_role revoke; TRUNCATE ve privileged owner ayrıca denetlenir |
 
 Açık farklar: bağımsız katalog stok alanı ürün bazlıdır; variant SKU ve stok gerekir. Taslak order status yalnız created/cancelled; teslimat, iade, dijital entitlement ve ödeme öncesi sipariş niyeti için ayrı güvenli yaşam döngüsü gerekir. Fixture wallet gerçek EC değildir. Üç taslak da kurulum onayı olmadan yürütülemez. V0.3 ile birlikte 16 SQL kaynağının ilgili hükümleri kayıtlıdır; tam migration/runtime testi yapılmadı. Sonraki denetim: geçmiş dalların diff ve test envanteri.
+
+## V0.5 — Geçmiş dalların ilk Git fark denetimi
+27 ilgili dalın tamamı main 7c086133690e9037e0b6e83e1cb845c19720836c ile GitHub compare API üzerinden karşılaştırıldı. Hepsi diverged. Ahead/behind ortak ataya göre commit sayısıdır; işlevin main'de eksik olduğunu kanıtlamaz. Tam dal adları ve SHA kaynak envanterindedir.
+
+| Dal kısa adı | Ahead | Behind |
+|---|---:|---:|
+| single-image-remove | 1 | 17 |
+| single-image-replace | 1 | 16 |
+| image-append | 1 | 18 |
+| cover-gallery-sync | 1 | 7 |
+| mobile-two-column | 1 | 6 |
+| mobile-grid-v3 | 1 | 5 |
+| dictionary-offset | 1 | 21 |
+| target-selector-i18n | 1 | 12 |
+| gallery-cinematic | 1 | 11 |
+| portrait-frame | 1 | 10 |
+| compact-controls | 1 | 9 |
+| customer-gallery | 1 | 14 |
+| image-order-cover | 1 | 15 |
+| image-policy-nine-language | 1 | 24 |
+| image-policy-integration | 2 | 26 |
+| producer-portal-isolated | 51 | 57 |
+| unified-label-fix | 1 | 22 |
+| unified-flow | 1 | 23 |
+| marketplace-v2-ec-experience | 38 | 4 |
+| product-image-i18n | 3 | 29 |
+| merchandise-cart-dialog | 5 | 558 |
+| gallery-localized-destination | 1 | 13 |
+| image-controls-root-cause | 1 | 8 |
+| default-text | 1 | 19 |
+| file-picker | 1 | 22 |
+| localization | 1 | 20 |
+| isolated-acceptance | 24 | 558 |
+
+Öncelikli ek kaynaklar:
+- producer-product-portal-v1-isolated: 17 değişen dosya; tests/producer-v1-{approval-gates,publication-gates,reviewer-gates,ui-static-check}.py, üç SQL fixture, workflow ve implementation contract. İçerik/test sonucu henüz doğrulanmadı.
+- test/marketplace-v2-isolated-acceptance: 11 değişen dosya; tests/marketplace-v2-{core-acceptance,isolated-acceptance,local-jwt,postgres-infrastructure,security-boundary,two-buyer-rls}.py; üç SQL fixture ve iki workflow. İçerik/test sonucu henüz doğrulanmadı.
+- merchandise-synthetic-cart-dialog-transition: merchandise.html, browser test ve workflow; 558 behind, kör merge yasak.
+- marketplace-v2-ec-experience: 23 değişen dosya; dijital yayın/teslimat ve birleşik sepet kaynakları; 38 ahead/4 behind.
+- Görsel/yerelleştirme dalları: tekil silme/değiştirme/append, file picker, kapak, sıra, iki sütun, mobil grid, portrait badge, compact controls, müşteri galerisi, hedef reyon ve sözlük düzeltmeleri. Fonksiyon düzeyinde main/preview eşlemesi henüz açık.
+
+Sonraki kapı: iki izole test dalındaki fixture/test sözleşmelerini okuyup kabul matrisiyle eşleştir; ardından görsel davranışların main/preview karşılaştırması. Dal fark denetimi tamamlandı, içerik denetimi tamamlanmadı. Uygulama kodu ve test ortamı değiştirilmedi.
