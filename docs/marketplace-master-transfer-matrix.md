@@ -1,6 +1,6 @@
 # Echoes Marketplace · Merchandise · EC — Ana aktarım ve kabul matrisi
 
-Sürüm 0.2 — 30 Kasım 2026. **Çalışma belgesi; nihai denetim veya satış onayı değildir.**
+Sürüm 0.3 — 30 Kasım 2026. **Çalışma belgesi; nihai denetim veya satış onayı değildir.**
 
 Kaynak main: 7c086133690e9037e0b6e83e1cb845c19720836c; feature: dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc; kabul edilmiş önizleme: c4f1c02ce229f9cdf6f40f861286950347370ac9. Kaynaklar: https://github.com/echoesofhumanity/Echoes-5/tree/7c086133690e9037e0b6e83e1cb845c19720836c ve https://github.com/echoesofhumanity/Echoes-5/tree/dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc. FEATURE: öneki ikinci kaynağı belirtir. Aşağıdaki durumlar önceki kaynak incelemeleri ve kullanıcı kabulüne dayanır; bu commit ile test çalıştırılmadı.
 
@@ -68,3 +68,33 @@ Kaynak sabiti: dcaa532ebb04122e2cdb6cd3f10fb2efbc6739dc. İncelenen JS: marketpl
 | D10 | D1 audit, D2 schema, D3 projection, D4 detail, D5 cart, D6 library, D7 languages/browser, D8 operations, D9 final live gate | D1–D8 checkout false; D9 explicit approval + G1–G10 |
 
 Mevcut preview sentetik sepeti gerçek yetki değildir. Yeni ortak sepet motoru ile orijinal D1 yeniden kullanım şartı arasındaki fark açık entegrasyon borcudur. Gerçek ödeme, hak ve teslimat kapıları tamamlanmadan açılmaz. Bu revizyon kaynak incelemesidir, test çalıştırılmadı.
+
+## V0.3 — Stok, atomik işlem ve finansal bütünlük
+Kaynak: Echoes-5 main 7c086133690e9037e0b6e83e1cb845c19720836c, docs/sql/marketplace-staging-v2-*.DRAFT.sql. 13 taslağın ilgili güvenlik hükümleri tarandı; SQL yürütülmedi. Aşağıdaki kabul maddeleri uygulama tamamlandı anlamına gelmez.
+
+| ID | Kaynak dosya öneki (marketplace-staging-v2-) | Zorunlu kural / kabul |
+|---|---|---|
+| F01 | cart-normalization | JSON dizi, 1–50 satır, UUID, 1–99 tamsayı, duplicate reddi; yeni varyant kimliğiyle uyarlanacak |
+| F02 | atomic-checkout | Auth, wallet lock, buyer+idempotency, canonical digest, aynı anahtar farklı sepet reddi, legacy wallet-global anahtar çakışması reddi |
+| F03 | atomic-checkout | Sıralı satıcı/ürün kilitleri, verified seller, satışa açık ürün, seller değişirse retry, sunucu fiyatı, güvenli tamsayı, yeterli stok/bakiye |
+| F04 | atomic-checkout | Sipariş, satır, rezervasyon, stok, debit, event tek transaction; herhangi bir hata tam rollback |
+| F05 | atomic-cancel | Wallet→order→product kilidi, buyer ownership, debit ve event kanıtı, rezervasyon cardinality, uygun durum, tek restock/reversal/void |
+| F06 | reservation-transition-guards | İlk state reserved; satır miktarı eşleşir; kimlik, miktar, zamanlar değişmez; delete yasak; release/consume geçişleri denetlenir |
+| F07 | order-lifecycle-guards | İlk created; kimlik/tutar değişmez; delete yasak; yalnız izinli geçişler |
+| F08 | integrity-guards; consolidated-integrity-guards | Satırlar immutable, event append-only; deferred order/line toplam mutabakatı; örtüşen trigger taslakları birlikte körlemesine kurulmaz |
+| F09 | ledger-event-reconciliation | Siparişe ait doğru buyer wallet; yabancı wallet yok; tek orijinal debit/created event; created için cancellation kanıtı yok; cancelled için reversal/event zorunlu |
+| F10 | seller-allocations; allocation-reconciliation | EC, pozitif gross, negatif olmayan bileşenler, operasyon cap, satıcı bazında line/allocation/order toplamları deferred mutabakat |
+| F11 | allocation-transition-guards | İlk pending, kimlik ve tutarlar immutable, delete yasak; void yalnız sipariş iptalinde |
+| F12 | unsplit-clearing | UNSPLIT-TEST-ONLY-v0, test_only true, pending/voided, order amount eşleşmesi, delete yasak; gerçek üretici tahsisi değildir |
+| F13 | rpc-access-guards | PUBLIC/anon erişimi kapalı, authenticated grant ancak açık onay ve tam test sonrası; SECURITY DEFINER owner/search_path/overload denetimi |
+
+### Açık teknik çelişkiler ve kabul engelleri
+- Eski UUID ürün bazlı normalizasyon varyant stok kimliğine genişletilmeli; aynı ürün farklı varyant kabul, aynı varyant duplicate normalize/reject sözleşmesi kesinleştirilmeli.
+- Eski split allocation ve daha yeni unsplit test clearing alternatiflerdir; aynı işlemde iki model kurulmaz. Gerçek oranlar onaysızdır.
+- Legacy ledger operation CHECK ve wallet-global idempotency uyumluluğu doğrulanmadan gerçek ledger yazılmaz.
+- Taslakların başındaki RAISE güvenlik kilitleri kaldırılmaz; yeni izole migration paketi ayrı incelenir.
+- Privileged writer, expiry TTL, tüketilmiş rezervasyon iadesi, gerçek auth/RLS, eşzamanlı satıcı askıya alma ve rollback testleri açık.
+- D2 dijital SQL ile JS arasında revise olayı farkı var: JS revise destekliyor, review_events action CHECK içermiyor. D3 view yalnız asset varlığını denetliyor; onay/scan kanıtı için ek sunucu koşulları gerekli. Bu farklar giderilmeden gerçek yayın yok.
+
+### Kabul kanıtı
+F01–F13 için olumlu/olumsuz test, son birim iki alıcı, çift iptal, aynı wallet eşzamanlı debit, stale price, foreign cancel, rollback ve mutabakat zorunlu. Bu revizyonda test çalıştırılmadı. Sonraki adım: kalan schema/izole journal ve dal farklarının denetimi.
