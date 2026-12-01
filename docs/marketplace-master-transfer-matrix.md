@@ -157,3 +157,21 @@ Açık farklar: bağımsız katalog stok alanı ürün bazlıdır; variant SKU v
 - Görsel/yerelleştirme dalları: tekil silme/değiştirme/append, file picker, kapak, sıra, iki sütun, mobil grid, portrait badge, compact controls, müşteri galerisi, hedef reyon ve sözlük düzeltmeleri. Fonksiyon düzeyinde main/preview eşlemesi henüz açık.
 
 Sonraki kapı: iki izole test dalındaki fixture/test sözleşmelerini okuyup kabul matrisiyle eşleştir; ardından görsel davranışların main/preview karşılaştırması. Dal fark denetimi tamamlandı, içerik denetimi tamamlanmadı. Uygulama kodu ve test ortamı değiştirilmedi.
+
+## V0.6 — Geçmiş Python kabul testleri
+10 test dosyasının assert/denial/PASS hükümleri incelendi; çalıştırılmadı. Kaynaklar: producer-product-portal-v1-isolated 46ee3d862a3d060ffc354e5a0fc2440a0e7e5e9d; marketplace-v2-isolated-acceptance 0a0ca37fa7f44c859df027ce98f632d255d0d230.
+
+| ID | tests/ kaynak (.py) | Kabul senaryosu |
+|---|---|---|
+| T01 | producer-v1-approval-gates | pending/forged seller, self approval, foreign asset reddi; approved seller izin; suspension product/asset blok |
+| T02 | producer-v1-publication-gates | bağımsız Marketplace/Merchandise onayları birlikte; curator bypass reddi; content revision+1, iki onay invalidation, revision rollback reddi, yeniden bağımsız onay, suspension ikisini blok |
+| T03 | producer-v1-reviewer-gates | reviewer rolü, self review reddi, audited decisions, repeat denial, suspension |
+| T04 | producer-v1-ui-static-check | gerekli kontrol ID, synthetic/noindex, JS syntax; eski fixture storage/network yasağı yeni kalıcı demo ile aynı kapsam değil |
+| T05 | marketplace-v2-core-acceptance | iki buyer/connection son stok tek kazanan, stock/journal/balance; repeat cancel, refund, void, foreign cancel reddi ve değişmeyen kayıtlar |
+| T06 | marketplace-v2-isolated-acceptance | disposable DB preflight, protected DSN/API reddi, installed schema şartı, iki connection race, private RPC HTTP denial |
+| T07 | marketplace-v2-local-jwt | localhost only, iki gerçek local Auth user, signed JWT, missing/forged/modified denial, PostgREST checkout/replay, foreign cancel, owner refund, overspend denial, journal/clearing/reservation |
+| T08 | marketplace-v2-postgres-infrastructure | disposable PG17, iki bağımsız session last-unit row lock |
+| T09 | marketplace-v2-security-boundary | browser roles schema/wallet/raw RPC denial, executor NOLOGIN NOBYPASSRLS, 8 FORCE RLS; gerçek JWT parity iddiası yok |
+| T10 | marketplace-v2-two-buyer-rls | iki fixture identity yalnız kendi wallet/order/lines/reservation/journal/clearing; kimlik yoksa sıfır kayıt |
+
+Yeni açık fark: preview tek target alanı ile bağımsız iki yayın onayını temsil etmiyor; target bazlı approval/publication state ve revision bağını koru. Eski statik test storage yasağı izole fixture kapsamına aittir, yeni persistent demo için uyarlanmış güvenlik testi gerekir. Local JWT test kodu gerçek production doğrulaması değildir. SQL fixture ve CI run kanıtları henüz incelenmedi. Sonraki: fixture ve workflow incelemesi, ardından preview/main görsel ve dil davranış eşlemesi. Test çalıştırılmadı, uygulama kodu değişmedi.
