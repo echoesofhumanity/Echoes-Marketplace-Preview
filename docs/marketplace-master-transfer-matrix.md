@@ -192,3 +192,9 @@ Kullanıcı talebi: denetim döngüye dönüşmeyecek. Geniş kaynak taraması b
 | 7 | İzole backend kabul ve nihai teslim | fixture/CI yeniden çalıştırma, güvenlik, açık üretim onayı |
 
 Her paket: tek değişiklik→test→commit; başarısız testte kök neden. Echoes-5 main, Admin V3, backup, Oracle, gerçek EC ve ödeme korunur. İlk paket için mevcut preview kodu okunarak yalnız gerekli modül geliştirilir; geniş denetim tekrarlanmaz.
+
+
+## Mandatory acceptance additions — 2026-12-03
+- GALLERY-06: Producer intake supports cover plus five additional images; storefront detail must show all approved actual images (1–6), preserve cover/order, swipe and enlargement, retain draft/history on unpublish. No fabricated images. Cover/order changes preserve approval; actual content changes require review. End-to-end browser acceptance pending.
+- GEO-PHYSICAL-01: Initial physical delivery country allowlist TR, US, CA, ZA, MA, IE, GB (duplicate Morocco removed; GB interpreted as UK, confirm if England-only intended). Product-level approved delivery destinations, explicit customer destination, storefront availability, cart revalidation and checkout enforcement; no inference from UI language. Digital products exempt from physical logistics restrictions, subject to existing rights/territory rules. No shipping rates or actual logistics availability assumed. Implementation and acceptance pending.
+- Both gates mandatory before final acceptance; no production writes or live payment authorization.
